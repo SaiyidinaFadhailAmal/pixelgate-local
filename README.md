@@ -9,13 +9,16 @@
 [![Model](https://img.shields.io/badge/QVAC-VisionPsy2--850M--GGUF_(CPU)-2f6b45?style=flat-square)](https://huggingface.co/qvac/VisionPsy2-850M-GGUF)
 [![Results](https://img.shields.io/badge/3x_Clean_Runs-21%2F21_PASS_·_0_Wrong_Clicks-2f6b45?style=flat-square)](RESULTS.md)
 [![Live Replay](https://img.shields.io/badge/Live_Replay_Lab-pixelgate--local.vercel.app-ffb020?style=flat-square&labelColor=121110)](https://pixelgate-local.vercel.app)
+[![Demo Video](https://img.shields.io/badge/Demo_Video-1%3A43_YouTube-a3241a?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/NyHm3mv7UX4)
 [![License: MIT](https://img.shields.io/badge/License-MIT-5e5a51?style=flat-square)](LICENSE)
 
-[**Live Replay Lab & Sandbox**](https://pixelgate-local.vercel.app) · [**Track 02 Results (`RESULTS.md`)**](RESULTS.md) · [**Verified JSON Evidence**](evidence/benchmark_summary.json) · [**3× Stability Proof**](evidence/stability_3x.json) · [**3-Arm BUG-09 Artifact**](evidence/research_probes/lexical_prior_checkbox/probe_report.json) · [**Bug Ledger (`BUGS.md`)**](BUGS.md)
+[**▶ Watch 1:43 Demo Video**](https://youtu.be/NyHm3mv7UX4) · [**Live Replay Lab & Sandbox**](https://pixelgate-local.vercel.app) · [**Track 02 Results (`RESULTS.md`)**](RESULTS.md) · [**Verified JSON Evidence**](evidence/benchmark_summary.json) · [**3× Stability Proof**](evidence/stability_3x.json) · [**3-Arm BUG-09 Artifact**](evidence/research_probes/lexical_prior_checkbox/probe_report.json) · [**Bug Ledger (`BUGS.md`)**](BUGS.md)
 
 </div>
 
-![PixelGate Local — Track 02 Computer-Use Replay Lab Cover](assets/cover_16x9.png)
+[![PixelGate Local — Watch 1:43 Track 02 Demo on YouTube](assets/cover_16x9.png)](https://youtu.be/NyHm3mv7UX4)
+
+<div align="center"><sub>Click the cover above to watch the <a href="https://youtu.be/NyHm3mv7UX4"><strong>1:43 Demo Video on YouTube</strong></a> or inspect every frame live at <a href="https://pixelgate-local.vercel.app"><strong>pixelgate-local.vercel.app</strong></a>.</sub></div>
 
 ---
 
