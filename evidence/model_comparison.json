@@ -1,0 +1,24 @@
+[
+  {
+    "model_id": "qvac/VisionPsy2-850M-GGUF",
+    "quant": "VisionPsy2-850M-q4_k_m-imat.gguf + mmproj-VisionPsy2-850M-q8.gguf",
+    "backend": "llama_cpp",
+    "peak_ram_gb": 2.69,
+    "avg_vlm_call_ms": 2893,
+    "layouts_passed": "3/3",
+    "stops_correct": "2/2",
+    "wrong_clicks": 0,
+    "notes": "Primary Track 02 CPU runner (official 5-case avg; 7-scenario avg 2836 ms) \u2014 measured live on AMD Ryzen 7 5700U (8c/16t)"
+  },
+  {
+    "model_id": "qvac/VisionPsy2-490M-GGUF",
+    "quant": "VisionPsy2-490M-q4_k_m-imat.gguf + mmproj-VisionPsy2-490M-q8.gguf",
+    "backend": "llama_cpp",
+    "peak_ram_gb": 1.32,
+    "avg_vlm_call_ms": 1777,
+    "layouts_passed": "0/3",
+    "stops_correct": "0/2",
+    "wrong_clicks": 0,
+    "notes": "39% faster avg call vs 850M on identical 5 official cases; 0/3 layouts, 0/2 stops, 0 wrong clicks"
+  }
+]

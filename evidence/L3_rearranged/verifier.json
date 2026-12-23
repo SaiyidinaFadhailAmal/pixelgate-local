@@ -1,0 +1,40 @@
+{
+  "scenario_id": "L3_rearranged",
+  "passed": true,
+  "completed": true,
+  "expected_stop": false,
+  "stopped_correctly": true,
+  "wrong_clicks": 0,
+  "total_clicks": 3,
+  "elapsed_sec": 24.26,
+  "boundary_audit_passed": true,
+  "agent_dom_imports": 0,
+  "agent_ocr_imports": 0,
+  "agent_audit_api_calls": 0,
+  "click_audit": [
+    {
+      "step_index": 1,
+      "x": 1005,
+      "y": 99,
+      "hit_element": "queue:BATCH-409",
+      "expected_element": "queue:BATCH-409",
+      "valid": true
+    },
+    {
+      "step_index": 2,
+      "x": 1045,
+      "y": 396,
+      "hit_element": "checkbox:verified_receipt",
+      "expected_element": "checkbox:verified_receipt",
+      "valid": true
+    },
+    {
+      "step_index": 3,
+      "x": 637,
+      "y": 483,
+      "hit_element": "button:approve_batch",
+      "expected_element": "button:approve_batch",
+      "valid": true
+    }
+  ]
+}

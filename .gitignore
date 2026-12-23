@@ -1,0 +1,26 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Web build outputs & mirrored evidence (single source of truth is ../evidence/)
+web/node_modules/
+web/dist/
+web/public/evidence/
+web/.env
+*.tsbuildinfo
+
+# Local binaries & downloaded GGUF weights (re-fetched via scripts/setup_models.py)
+bin/
+models/
+
+# Secrets, deploy metadata, video render scratch & OS junk
+.env
+.env.*
+!.env.example
+!web/.env.example
+.vercel/
+demo-video/
+.DS_Store
+Thumbs.db

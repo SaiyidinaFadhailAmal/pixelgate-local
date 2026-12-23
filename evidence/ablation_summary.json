@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "A \u00b7 Naive Raw-Coord VisionPsy2",
+    "description": "Direct (x, y) coordinate prompting on raw screenshot (no SoM, no crop-verify)",
+    "layouts_passed": "0/3",
+    "stops_correct": "0/2",
+    "wrong_clicks": 9,
+    "avg_sec": 15.1,
+    "verdict": "FAIL"
+  },
+  {
+    "variant": "B \u00b7 Single-Pass SoM Only",
+    "description": "Pure-pixel SoM tags + 1-shot VisionPsy2 call (no Twin Guard, no Stage-2 crop-verify)",
+    "layouts_passed": "3/3",
+    "stops_correct": "0/2",
+    "wrong_clicks": 2,
+    "avg_sec": 3.5,
+    "verdict": "PARTIAL"
+  },
+  {
+    "variant": "C \u00b7 PixelGate Local (Full)",
+    "description": "Pure-pixel SoM + Perceptual Twin Guard + Stage-2 Crop-Verify + Closed-Loop Abstention",
+    "layouts_passed": "3/3",
+    "stops_correct": "2/2",
+    "wrong_clicks": 0,
+    "avg_sec": 23.5,
+    "verdict": "PASS"
+  }
+]

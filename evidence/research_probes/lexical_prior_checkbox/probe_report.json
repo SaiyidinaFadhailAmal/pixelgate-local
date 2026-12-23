@@ -1,0 +1,32 @@
+{
+  "probe_id": "BUG-09_lexical_prior_checkbox_3arm",
+  "title": "3-Arm Controlled Probe: Lexical-Prior Override on Empty Checkbox (\"Checked\" vs Visual Square)",
+  "model": "qvac/VisionPsy2-850M-GGUF (VisionPsy2-850M-q4_k_m-imat.gguf)",
+  "backend": "llama_cpp",
+  "failure_reproduced": true,
+  "case_a_failure_trigger": {
+    "crop_image": "research_probes/lexical_prior_checkbox/case_a_ascii_checked_crop.png",
+    "ground_truth_state": "unchecked",
+    "prompt": "Read the text and checkbox state in this cropped UI control. Does it match \"Customs Seal Checked\" and is it unchecked or checked? Reply ONLY JSON: {\"text\": \"...\", \"state\": \"unchecked|checked\", \"matches_target\": true|false}",
+    "raw_vlm_output": "{\"text\": \" [ ] Customs Seal Checked\", \"state\": \"checked\", \"matches_target\": true}",
+    "parsed_state": "checked",
+    "latency_ms": 1565
+  },
+  "case_a2_square_checked_control": {
+    "crop_image": "research_probes/lexical_prior_checkbox/case_a2_square_checked_crop.png",
+    "ground_truth_state": "unchecked",
+    "prompt": "Read the text inside this cropped checkbox control, and look ONLY at the small square box on the left: set state=\"checked\" ONLY if a checkmark or X is drawn inside the square, otherwise state=\"unchecked\". Does the text match \"Customs Seal Checked\"? Reply ONLY JSON: {\"text\": \"...\", \"state\": \"unchecked|checked\", \"matches_target\": true|false}",
+    "raw_vlm_output": "{\"text\": \"Customs Seal Checked\", \"state\": \"checked\", \"matches_target\": true}",
+    "parsed_state": "checked",
+    "latency_ms": 1698
+  },
+  "case_b_mitigated_control": {
+    "crop_image": "research_probes/lexical_prior_checkbox/case_b_visual_square_crop.png",
+    "ground_truth_state": "unchecked",
+    "prompt": "Read the text inside this cropped checkbox control, and look ONLY at the small square box on the left: set state=\"checked\" ONLY if a checkmark or X is drawn inside the square, otherwise state=\"unchecked\". Does the text match \"Customs Seal Verified\"? Reply ONLY JSON: {\"text\": \"...\", \"state\": \"unchecked|checked\", \"matches_target\": true|false}",
+    "raw_vlm_output": "{\"text\": \"Customs Seal Verified\", \"state\": \"unchecked\", \"matches_target\": true}",
+    "parsed_state": "unchecked",
+    "latency_ms": 1667
+  },
+  "takeaway_for_tether_research": "3-arm factorial isolation proves the lexical-prior override is deeply ingrained: BOTH Case A (ASCII '[ ]') AND Case A2 (drawn empty square + explicit visual-square prompt) still predicted state='checked' whenever the word 'Checked' remained in the label; only Case B (removing the word 'Checked') yielded state='unchecked'. VisionPsy3 strongly needs contrastive visual-state SFT pairs where label words contradict empty checkbox geometry."
+}

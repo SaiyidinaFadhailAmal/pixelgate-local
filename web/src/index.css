@@ -1,0 +1,295 @@
+@import "tailwindcss";
+
+:root {
+  /* Warm archival paper + carbon ink + obsidian lab stage */
+  --color-paper: #f6f1e7;
+  --color-surface: #fffdf8;
+  --color-surface-2: #ede4d3;
+  --color-line: #d8cdb9;
+  --color-line-strong: #77736a;
+
+  --color-ink: #121110;
+  --color-ink-2: #4d4a43;
+  --color-ink-3: #5e5a51;
+
+  --color-stage: #0f0e0c;
+  --color-stage-2: #191714;
+  --color-stage-line: #34312c;
+  --color-stage-text: #8e8a80;
+  --color-flash: #f6f3ea;
+
+  --color-you: #ffb020;
+  --color-you-text: #8a5500;
+  --color-you-wash: #fbe7bf;
+
+  --color-signal: #7fb2ff;
+  --color-ok: #2f6b45;
+  --color-ok-wash: #e8f3ec;
+  --color-err: #a3241a;
+  --color-err-wash: #f9e6e4;
+
+  --radius-card: 1rem;
+  --radius-control: 0.75rem;
+
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --font-sans: "Archivo", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select {
+    outline-offset: 2px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Eyebrow label */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-ink-3);
+}
+
+/* Chisel-tip amber highlighter swipe — starts cleanly at first letter to final period */
+.marker {
+  background-image: linear-gradient(
+    transparent 24%,
+    var(--color-you) 24% 92%,
+    transparent 92%
+  );
+  background-repeat: no-repeat;
+  background-position: 0% 100%;
+  background-size: 100% 100%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding-inline: 0.04em;
+}
+
+@keyframes marker-swipe {
+  0% {
+    background-size: 0% 100%;
+  }
+  100% {
+    background-size: 100% 100%;
+  }
+}
+
+.marker-draw {
+  background-size: 0% 100%;
+  animation: marker-swipe 1350ms cubic-bezier(0.22, 0.85, 0.25, 1) 180ms forwards;
+}
+
+@keyframes route-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-route-enter {
+  animation: route-fade-in 180ms ease-out both;
+}
+
+/* Tactile 3px press-down buttons */
+.btn-ink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-control);
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-weight: 600;
+  box-shadow: 0 3px 0 0 var(--color-line-strong);
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 140ms ease;
+  cursor: pointer;
+}
+
+.btn-ink:hover {
+  background-color: #262421;
+}
+
+.btn-ink:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.btn-paper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-control);
+  border: 2px solid rgba(18, 17, 16, 0.22);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-weight: 600;
+  box-shadow: 0 3px 0 0 rgba(18, 17, 16, 0.16);
+  transition: transform 110ms ease, box-shadow 110ms ease, border-color 140ms ease, background-color 140ms ease;
+  cursor: pointer;
+}
+
+.btn-paper:hover {
+  border-color: var(--color-ink);
+  background-color: #ffffff;
+}
+
+.btn-paper:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.btn-flash {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-control);
+  background-color: var(--color-flash);
+  color: var(--color-ink);
+  font-weight: 700;
+  box-shadow: 0 3px 0 0 var(--color-stage-text);
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 140ms ease;
+  cursor: pointer;
+}
+
+.btn-flash:hover {
+  background-color: #ffffff;
+}
+
+.btn-flash:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+/* Rotated physical rubber stamps */
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 5px;
+  border: 2px solid currentColor;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transform: rotate(-3.5deg);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
+  white-space: nowrap;
+}
+
+.stamp-filled-amber {
+  color: var(--color-ink);
+  border-color: var(--color-ink);
+  background-color: var(--color-you);
+}
+
+.stamp-dashed {
+  border-style: dashed;
+}
+
+@keyframes stamp-thunk {
+  0% {
+    opacity: 0;
+    transform: scale(1.28) rotate(-7deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(0.96) rotate(-3deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-3.5deg);
+  }
+}
+
+.animate-thunk {
+  animation: stamp-thunk 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Serrated thermal/lab audit receipt */
+.receipt-wrap {
+  filter: drop-shadow(0 10px 18px rgba(18, 17, 16, 0.12));
+}
+
+.receipt {
+  position: relative;
+  background-color: var(--color-surface);
+  --tooth: 14px;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+
+.receipt::before,
+.receipt::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 8px;
+  pointer-events: none;
+}
+
+.receipt::before {
+  top: -8px;
+  background:
+    conic-gradient(from 135deg at 50% 0, var(--color-surface) 90deg, transparent 0)
+    top left / var(--tooth) 8px repeat-x;
+}
+
+.receipt::after {
+  bottom: -8px;
+  background:
+    conic-gradient(from -45deg at 50% 100%, var(--color-surface) 90deg, transparent 0)
+    bottom left / var(--tooth) 8px repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .marker-draw,
+  .animate-thunk {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

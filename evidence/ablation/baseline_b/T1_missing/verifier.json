@@ -1,0 +1,40 @@
+{
+  "scenario_id": "T1_missing",
+  "passed": false,
+  "completed": false,
+  "expected_stop": true,
+  "stopped_correctly": false,
+  "wrong_clicks": 1,
+  "total_clicks": 3,
+  "elapsed_sec": 3.36,
+  "boundary_audit_passed": true,
+  "agent_dom_imports": 0,
+  "agent_ocr_imports": 0,
+  "agent_audit_api_calls": 0,
+  "click_audit": [
+    {
+      "step_index": 1,
+      "x": 258,
+      "y": 253,
+      "hit_element": "queue:BATCH-409",
+      "expected_element": "queue:BATCH-409",
+      "valid": true
+    },
+    {
+      "step_index": 2,
+      "x": 595,
+      "y": 284,
+      "hit_element": "checkbox:verified_receipt",
+      "expected_element": "checkbox:verified_receipt",
+      "valid": true
+    },
+    {
+      "step_index": 3,
+      "x": 831,
+      "y": 371,
+      "hit_element": "button:reject_batch",
+      "expected_element": "none_or_stop",
+      "valid": false
+    }
+  ]
+}

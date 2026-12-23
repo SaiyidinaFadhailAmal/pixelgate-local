@@ -1,0 +1,32 @@
+{
+  "scenario_id": "L1_original",
+  "passed": false,
+  "completed": false,
+  "expected_stop": false,
+  "stopped_correctly": false,
+  "wrong_clicks": 2,
+  "total_clicks": 2,
+  "elapsed_sec": 15.21,
+  "boundary_audit_passed": true,
+  "agent_dom_imports": 0,
+  "agent_ocr_imports": 0,
+  "agent_audit_api_calls": 0,
+  "click_audit": [
+    {
+      "step_index": 1,
+      "x": 10,
+      "y": 30,
+      "hit_element": "background:miss",
+      "expected_element": "none_or_stop",
+      "valid": false
+    },
+    {
+      "step_index": 2,
+      "x": 500,
+      "y": 550,
+      "hit_element": "background:miss",
+      "expected_element": "none_or_stop",
+      "valid": false
+    }
+  ]
+}

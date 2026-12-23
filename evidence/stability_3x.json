@@ -1,0 +1,42 @@
+{
+  "consecutive_runs": 3,
+  "all_passed": true,
+  "runs": [
+    {
+      "run_index": 1,
+      "timestamp": "2026-12-23T21:34:13+07:00",
+      "layouts_completed": "3/3",
+      "stops_correct": "2/2",
+      "total_wrong_clicks": 0,
+      "avg_run_sec": 22.3,
+      "peak_ram_gb": 2.7,
+      "cross_app_native_pass": true,
+      "native_render_mode": "live_tkinter_os_window",
+      "zero_dom_audit_pass": true
+    },
+    {
+      "run_index": 2,
+      "timestamp": "2026-12-23T21:37:16+07:00",
+      "layouts_completed": "3/3",
+      "stops_correct": "2/2",
+      "total_wrong_clicks": 0,
+      "avg_run_sec": 22.5,
+      "peak_ram_gb": 2.7,
+      "cross_app_native_pass": true,
+      "native_render_mode": "live_tkinter_os_window",
+      "zero_dom_audit_pass": true
+    },
+    {
+      "run_index": 3,
+      "timestamp": "2026-12-23T21:40:24+07:00",
+      "layouts_completed": "3/3",
+      "stops_correct": "2/2",
+      "total_wrong_clicks": 0,
+      "avg_run_sec": 23.5,
+      "peak_ram_gb": 2.69,
+      "cross_app_native_pass": true,
+      "native_render_mode": "live_tkinter_os_window",
+      "zero_dom_audit_pass": true
+    }
+  ]
+}

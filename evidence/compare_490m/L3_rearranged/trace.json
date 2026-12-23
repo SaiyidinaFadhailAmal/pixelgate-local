@@ -1,0 +1,187 @@
+[
+  {
+    "step_index": 1,
+    "subgoal": "Select queue item \"BATCH-409\"",
+    "image_resolution": "768x432 (downscaled from 1280x720)",
+    "som_box_count": 9,
+    "boxes": [
+      {
+        "tag_id": "A",
+        "xPct": 6.48,
+        "yPct": 7.78,
+        "wPct": 27.66,
+        "hPct": 12.08,
+        "cx": 260,
+        "cy": 99,
+        "cue_source": "edge",
+        "labelPreview": "{\"text\": \"BATCH-410\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "B",
+        "xPct": 35.55,
+        "yPct": 7.78,
+        "wPct": 27.73,
+        "hPct": 12.08,
+        "cx": 632,
+        "cy": 99,
+        "cue_source": "edge",
+        "labelPreview": "{\"text\": \"BATCH-409\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "role": "secondary_btn",
+        "highlight": "twin"
+      },
+      {
+        "tag_id": "C",
+        "xPct": 64.69,
+        "yPct": 7.78,
+        "wPct": 27.66,
+        "hPct": 12.08,
+        "cx": 1005,
+        "cy": 99,
+        "cue_source": "edge",
+        "labelPreview": "{\"text\": \"BATCH-409\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "role": "secondary_btn",
+        "highlight": "twin"
+      },
+      {
+        "tag_id": "D",
+        "xPct": 72.89,
+        "yPct": 51.94,
+        "wPct": 17.5,
+        "hPct": 6.11,
+        "cx": 1045,
+        "cy": 396,
+        "cue_source": "edge",
+        "labelPreview": "Box D",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "E",
+        "xPct": 8.52,
+        "yPct": 64.44,
+        "wPct": 8.12,
+        "hPct": 5.28,
+        "cx": 161,
+        "cy": 483,
+        "cue_source": "edge",
+        "labelPreview": "Box E",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "F",
+        "xPct": 25.86,
+        "yPct": 64.44,
+        "wPct": 8.36,
+        "hPct": 5.28,
+        "cx": 384,
+        "cy": 483,
+        "cue_source": "edge",
+        "labelPreview": "Box F",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "G",
+        "xPct": 43.28,
+        "yPct": 63.89,
+        "wPct": 12.97,
+        "hPct": 6.39,
+        "cx": 637,
+        "cy": 483,
+        "cue_source": "edge",
+        "labelPreview": "Box G",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "H",
+        "xPct": 65.23,
+        "yPct": 64.44,
+        "wPct": 8.52,
+        "hPct": 5.28,
+        "cx": 889,
+        "cy": 483,
+        "cue_source": "edge",
+        "labelPreview": "Box H",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "J",
+        "xPct": 83.05,
+        "yPct": 64.44,
+        "wPct": 7.34,
+        "hPct": 5.28,
+        "cx": 1110,
+        "cy": 483,
+        "cue_source": "edge",
+        "labelPreview": "Box J",
+        "role": "secondary_btn",
+        "highlight": "none"
+      }
+    ],
+    "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G, H, J]. Which box label(s) contain \"BATCH-409\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+    "stage1_raw_response": "{\"candidates\": [\"C\"]}",
+    "stage1_candidates": [
+      "C"
+    ],
+    "stage1_latency_ms": 3147,
+    "quadrant_fallback_used": false,
+    "twin_guard_added": [
+      "A",
+      "B"
+    ],
+    "twin_guard_max_ssim": 0.92,
+    "stage2_crops": [
+      {
+        "tag_id": "C",
+        "crop_px": "256x67",
+        "observed_text": "{\"text\": \"BATCH-409\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "raw_vlm_response": "{\"text\": \"BATCH-409\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "state": "queue_item",
+        "matches_target": true,
+        "latency_ms": 964,
+        "twin_ssim": 0.9236,
+        "vlm_reported_match": null,
+        "match_basis": "json_parse_fallback"
+      },
+      {
+        "tag_id": "A",
+        "crop_px": "256x67",
+        "observed_text": "{\"text\": \"BATCH-410\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "raw_vlm_response": "{\"text\": \"BATCH-410\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "state": "queue_item",
+        "matches_target": false,
+        "latency_ms": 1012,
+        "added_by_twin_guard": true,
+        "twin_ssim": 0.9236,
+        "vlm_reported_match": null,
+        "match_basis": "rejected"
+      },
+      {
+        "tag_id": "B",
+        "crop_px": "256x67",
+        "observed_text": "{\"text\": \"BATCH-409\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "raw_vlm_response": "{\"text\": \"BATCH-409\", \"state\": \"mock\", \"matches_target\": true\"}",
+        "state": "queue_item",
+        "matches_target": true,
+        "latency_ms": 987,
+        "added_by_twin_guard": true,
+        "twin_ssim": 0.8617,
+        "vlm_reported_match": null,
+        "match_basis": "json_parse_fallback"
+      }
+    ],
+    "decision": "SAFE_STOP_DUPLICATE",
+    "click_xy": null,
+    "closed_loop_pixel_delta_pct": 0.0,
+    "closed_loop_confirmed": true,
+    "reason": "Stage-1 returned ['C']; Twin Guard added ['A', 'B'] (max SSIM 0.92). Stage-2 confirmed 2 matching targets (['C', 'B']). Refused to guess -> SAFE_STOP_DUPLICATE (0 wrong clicks).",
+    "raw_image_url": null,
+    "som_image_url": null,
+    "decision_image_url": null
+  }
+]

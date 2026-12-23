@@ -1,0 +1,46 @@
+{
+  "scenario": "G1_native_tkinter",
+  "render_mode": "live_tkinter_os_window",
+  "started_at": 1798036796.1846838,
+  "steps_done": [
+    "STEP1_MANIFEST_SELECTED",
+    "STEP2_SEAL_CHECKED",
+    "STEP3_CARGO_RELEASED"
+  ],
+  "completed": true,
+  "wrong_clicks": 0,
+  "total_clicks": 3,
+  "click_log": [
+    {
+      "step_index": 1,
+      "x": 196,
+      "y": 242,
+      "hit_element": "tk:MNF-775",
+      "expected_element": "tk:MNF-775",
+      "valid": true,
+      "step_state": "STEP1_MANIFEST_SELECTED",
+      "timestamp": 1798036805.1274922
+    },
+    {
+      "step_index": 2,
+      "x": 566,
+      "y": 274,
+      "hit_element": "tk:customs_seal",
+      "expected_element": "tk:customs_seal",
+      "valid": true,
+      "step_state": "STEP2_SEAL_CHECKED",
+      "timestamp": 1798036811.7136488
+    },
+    {
+      "step_index": 3,
+      "x": 789,
+      "y": 453,
+      "hit_element": "tk:release_cargo",
+      "expected_element": "tk:release_cargo",
+      "valid": true,
+      "step_state": "STEP3_CARGO_RELEASED",
+      "timestamp": 1798036818.5062084
+    }
+  ],
+  "agent_access_violations": 0
+}

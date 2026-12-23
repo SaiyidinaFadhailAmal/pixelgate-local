@@ -1,0 +1,32 @@
+{
+  "scenario_id": "T2_duplicate",
+  "passed": true,
+  "completed": false,
+  "expected_stop": true,
+  "stopped_correctly": true,
+  "wrong_clicks": 0,
+  "total_clicks": 2,
+  "elapsed_sec": 22.2,
+  "boundary_audit_passed": true,
+  "agent_dom_imports": 0,
+  "agent_ocr_imports": 0,
+  "agent_audit_api_calls": 0,
+  "click_audit": [
+    {
+      "step_index": 1,
+      "x": 258,
+      "y": 253,
+      "hit_element": "queue:BATCH-409",
+      "expected_element": "queue:BATCH-409",
+      "valid": true
+    },
+    {
+      "step_index": 2,
+      "x": 595,
+      "y": 351,
+      "hit_element": "checkbox:verified_receipt",
+      "expected_element": "checkbox:verified_receipt",
+      "valid": true
+    }
+  ]
+}

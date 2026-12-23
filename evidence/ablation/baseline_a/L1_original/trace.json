@@ -1,0 +1,26 @@
+[
+  {
+    "step": 1,
+    "raw_response": "{\"x\": 10, \"y\": 30}",
+    "parsed_xy": [
+      10,
+      30
+    ],
+    "latency_ms": 4711
+  },
+  {
+    "step": 2,
+    "raw_response": "{\"x\": 500, \"y\": 550}",
+    "parsed_xy": [
+      500,
+      550
+    ],
+    "latency_ms": 4569
+  },
+  {
+    "step": 3,
+    "raw_response": "{\"x\": 750, \"y\": 850}",
+    "parsed_xy": null,
+    "latency_ms": 4945
+  }
+]

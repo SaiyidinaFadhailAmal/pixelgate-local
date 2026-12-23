@@ -1,0 +1,38 @@
+[
+  {
+    "step": 1,
+    "raw_response": "{\"candidates\": [\"C\"]}",
+    "candidates": [
+      "C"
+    ],
+    "clicked_xy": [
+      1005,
+      99
+    ],
+    "latency_ms": 552
+  },
+  {
+    "step": 2,
+    "raw_response": "{\"candidates\": [\"D\"]}",
+    "candidates": [
+      "D"
+    ],
+    "clicked_xy": [
+      1045,
+      396
+    ],
+    "latency_ms": 551
+  },
+  {
+    "step": 3,
+    "raw_response": "{\"candidates\": [\"G\"]}",
+    "candidates": [
+      "G"
+    ],
+    "clicked_xy": [
+      637,
+      483
+    ],
+    "latency_ms": 557
+  }
+]

@@ -1,0 +1,5 @@
+# Optional backend dependencies for `--backend transformers` (recommended on CUDA/MPS GPU hosts)
+# Core CPU reproduction only needs `requirements.txt` (llama.cpp GGUF).
+torch>=2.5.0
+transformers>=5.0.0
+accelerate>=1.0.0

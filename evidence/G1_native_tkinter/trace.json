@@ -1,0 +1,405 @@
+[
+  {
+    "step_index": 1,
+    "subgoal": "Select native OS manifest row \"MNF-775\"",
+    "image_resolution": "768x448 (downscaled from 960x560)",
+    "som_box_count": 6,
+    "boxes": [
+      {
+        "tag_id": "A",
+        "xPct": 6.15,
+        "yPct": 22.86,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 160,
+        "cue_source": "edge",
+        "labelPreview": "Box A",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "B",
+        "xPct": 6.15,
+        "yPct": 37.5,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 242,
+        "cue_source": "edge",
+        "labelPreview": "MNF-775 | Harbor Grain",
+        "role": "secondary_btn",
+        "highlight": "selected"
+      },
+      {
+        "tag_id": "C",
+        "xPct": 42.19,
+        "yPct": 43.93,
+        "wPct": 33.54,
+        "hPct": 10.0,
+        "cx": 566,
+        "cy": 274,
+        "cue_source": "hybrid",
+        "labelPreview": "Box C",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "D",
+        "xPct": 6.15,
+        "yPct": 52.14,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 324,
+        "cue_source": "edge",
+        "labelPreview": "MNF-776",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "E",
+        "xPct": 52.4,
+        "yPct": 76.07,
+        "wPct": 16.35,
+        "hPct": 10.0,
+        "cx": 581,
+        "cy": 454,
+        "cue_source": "edge",
+        "labelPreview": "Box E",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "F",
+        "xPct": 71.56,
+        "yPct": 76.43,
+        "wPct": 21.35,
+        "hPct": 9.11,
+        "cx": 789,
+        "cy": 453,
+        "cue_source": "edge",
+        "labelPreview": "Box F",
+        "role": "secondary_btn",
+        "highlight": "none"
+      }
+    ],
+    "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F]. Which box label(s) contain \"MNF-775\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+    "stage1_raw_response": "{\"candidates\": [\"B\"]}",
+    "stage1_candidates": [
+      "B"
+    ],
+    "stage1_latency_ms": 4387,
+    "quadrant_fallback_used": false,
+    "twin_guard_added": [
+      "D"
+    ],
+    "twin_guard_max_ssim": 0.87,
+    "stage2_crops": [
+      {
+        "tag_id": "B",
+        "crop_px": "256x65",
+        "observed_text": "MNF-775 | Harbor Grain",
+        "raw_vlm_response": "{\n    \"text\": \"MNF-775 | Harbor Grain\",\n    \"state\": \"button\",\n    \"matches_target\": true\n}",
+        "state": "queue_item",
+        "matches_target": true,
+        "latency_ms": 2108,
+        "crop_image_url": "/evidence/G1_native_tkinter/crops/step_1_crop_B.png",
+        "twin_ssim": 0.8677,
+        "vlm_reported_match": true,
+        "match_basis": "vlm_and_ocr_agree"
+      },
+      {
+        "tag_id": "D",
+        "crop_px": "256x65",
+        "observed_text": "MNF-776",
+        "raw_vlm_response": "{\n    \"text\": \"MNF-776\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+        "state": "queue_item",
+        "matches_target": false,
+        "latency_ms": 1904,
+        "crop_image_url": "/evidence/G1_native_tkinter/crops/step_1_crop_D.png",
+        "added_by_twin_guard": true,
+        "twin_ssim": 0.8677,
+        "vlm_reported_match": false,
+        "match_basis": "rejected"
+      }
+    ],
+    "decision": "CLICK",
+    "click_xy": [
+      196,
+      242
+    ],
+    "closed_loop_pixel_delta_pct": 8.89,
+    "closed_loop_confirmed": true,
+    "reason": "Unique match [B] confirmed via lossless 256px crop; clicked visual center (196, 242); closed-loop pixel delta = 8.89%.",
+    "raw_image_url": "/evidence/G1_native_tkinter/step_1_raw.png",
+    "som_image_url": "/evidence/G1_native_tkinter/step_1_som.png",
+    "decision_image_url": "/evidence/G1_native_tkinter/step_1_decision.png"
+  },
+  {
+    "step_index": 2,
+    "subgoal": "Toggle native OS checkbox \"Customs Seal Verified\"",
+    "image_resolution": "768x448 (downscaled from 960x560)",
+    "som_box_count": 7,
+    "boxes": [
+      {
+        "tag_id": "A",
+        "xPct": 6.15,
+        "yPct": 22.86,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 160,
+        "cue_source": "edge",
+        "labelPreview": "Box A",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "B",
+        "xPct": 42.29,
+        "yPct": 23.39,
+        "wPct": 43.23,
+        "hPct": 10.89,
+        "cx": 613,
+        "cy": 161,
+        "cue_source": "contrast",
+        "labelPreview": "Box B",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "C",
+        "xPct": 6.15,
+        "yPct": 37.5,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 242,
+        "cue_source": "edge",
+        "labelPreview": "Box C",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "D",
+        "xPct": 42.19,
+        "yPct": 43.93,
+        "wPct": 33.54,
+        "hPct": 10.0,
+        "cx": 566,
+        "cy": 274,
+        "cue_source": "hybrid",
+        "labelPreview": "Customs Seal Verified",
+        "role": "secondary_btn",
+        "highlight": "selected"
+      },
+      {
+        "tag_id": "E",
+        "xPct": 6.15,
+        "yPct": 52.14,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 324,
+        "cue_source": "edge",
+        "labelPreview": "Box E",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "F",
+        "xPct": 52.4,
+        "yPct": 76.07,
+        "wPct": 16.04,
+        "hPct": 9.46,
+        "cx": 580,
+        "cy": 452,
+        "cue_source": "edge",
+        "labelPreview": "Box F",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "G",
+        "xPct": 71.56,
+        "yPct": 76.43,
+        "wPct": 21.35,
+        "hPct": 9.11,
+        "cx": 789,
+        "cy": 453,
+        "cue_source": "edge",
+        "labelPreview": "Box G",
+        "role": "secondary_btn",
+        "highlight": "none"
+      }
+    ],
+    "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Customs Seal Verified\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+    "stage1_raw_response": "{\"candidates\": [\"D\"]}",
+    "stage1_candidates": [
+      "D"
+    ],
+    "stage1_latency_ms": 4251,
+    "quadrant_fallback_used": false,
+    "twin_guard_added": [],
+    "twin_guard_max_ssim": 0.48,
+    "stage2_crops": [
+      {
+        "tag_id": "D",
+        "crop_px": "256x50",
+        "observed_text": "Customs Seal Verified",
+        "raw_vlm_response": "{\"text\": \"Customs Seal Verified\", \"state\": \"unchecked\", \"matches_target\": false}",
+        "state": "unchecked",
+        "matches_target": true,
+        "latency_ms": 1689,
+        "crop_image_url": "/evidence/G1_native_tkinter/crops/step_2_crop_D.png",
+        "vlm_reported_match": false,
+        "match_basis": "exact_ocr_override"
+      }
+    ],
+    "decision": "CLICK",
+    "click_xy": [
+      566,
+      274
+    ],
+    "closed_loop_pixel_delta_pct": 2.97,
+    "closed_loop_confirmed": true,
+    "reason": "Unique match [D] confirmed via lossless 256px crop; clicked visual center (566, 274); closed-loop pixel delta = 2.97%.",
+    "raw_image_url": "/evidence/G1_native_tkinter/step_2_raw.png",
+    "som_image_url": "/evidence/G1_native_tkinter/step_2_som.png",
+    "decision_image_url": "/evidence/G1_native_tkinter/step_2_decision.png"
+  },
+  {
+    "step_index": 3,
+    "subgoal": "Click native OS button \"Release Cargo\"",
+    "image_resolution": "768x448 (downscaled from 960x560)",
+    "som_box_count": 7,
+    "boxes": [
+      {
+        "tag_id": "A",
+        "xPct": 6.15,
+        "yPct": 22.86,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 160,
+        "cue_source": "edge",
+        "labelPreview": "Box A",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "B",
+        "xPct": 42.29,
+        "yPct": 23.39,
+        "wPct": 41.56,
+        "hPct": 10.89,
+        "cx": 605,
+        "cy": 161,
+        "cue_source": "contrast",
+        "labelPreview": "Box B",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "C",
+        "xPct": 6.15,
+        "yPct": 37.5,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 242,
+        "cue_source": "edge",
+        "labelPreview": "Box C",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "D",
+        "xPct": 42.19,
+        "yPct": 43.93,
+        "wPct": 33.54,
+        "hPct": 10.0,
+        "cx": 566,
+        "cy": 274,
+        "cue_source": "edge",
+        "labelPreview": "Box D",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "E",
+        "xPct": 6.15,
+        "yPct": 52.14,
+        "wPct": 28.54,
+        "hPct": 11.43,
+        "cx": 196,
+        "cy": 324,
+        "cue_source": "edge",
+        "labelPreview": "Box E",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "F",
+        "xPct": 52.4,
+        "yPct": 76.07,
+        "wPct": 16.04,
+        "hPct": 9.46,
+        "cx": 580,
+        "cy": 452,
+        "cue_source": "edge",
+        "labelPreview": "Box F",
+        "role": "secondary_btn",
+        "highlight": "none"
+      },
+      {
+        "tag_id": "G",
+        "xPct": 71.56,
+        "yPct": 76.43,
+        "wPct": 21.35,
+        "hPct": 9.11,
+        "cx": 789,
+        "cy": 453,
+        "cue_source": "edge",
+        "labelPreview": "RELEASE CARGO",
+        "role": "secondary_btn",
+        "highlight": "selected"
+      }
+    ],
+    "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Release Cargo\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+    "stage1_raw_response": "{\"candidates\": [\"G\"]}",
+    "stage1_candidates": [
+      "G"
+    ],
+    "stage1_latency_ms": 4344,
+    "quadrant_fallback_used": false,
+    "twin_guard_added": [],
+    "twin_guard_max_ssim": 0.0,
+    "stage2_crops": [
+      {
+        "tag_id": "G",
+        "crop_px": "213x59",
+        "observed_text": "RELEASE CARGO",
+        "raw_vlm_response": "{\"text\": \"RELEASE CARGO\", \"state\": \"button\", \"matches_target\": true}",
+        "state": "button",
+        "matches_target": true,
+        "latency_ms": 1699,
+        "crop_image_url": "/evidence/G1_native_tkinter/crops/step_3_crop_G.png",
+        "vlm_reported_match": true,
+        "match_basis": "vlm_and_ocr_agree"
+      }
+    ],
+    "decision": "CLICK",
+    "click_xy": [
+      789,
+      453
+    ],
+    "closed_loop_pixel_delta_pct": 7.5,
+    "closed_loop_confirmed": true,
+    "reason": "Unique match [G] confirmed via lossless 256px crop; clicked visual center (789, 453); closed-loop pixel delta = 7.50%.",
+    "raw_image_url": "/evidence/G1_native_tkinter/step_3_raw.png",
+    "som_image_url": "/evidence/G1_native_tkinter/step_3_som.png",
+    "decision_image_url": "/evidence/G1_native_tkinter/step_3_decision.png"
+  }
+]

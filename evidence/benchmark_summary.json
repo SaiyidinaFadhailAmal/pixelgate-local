@@ -1,0 +1,3549 @@
+{
+  "data_source": "live_verified_evidence",
+  "banner_note": "Verified live local run on AMD Ryzen 7 5700U (8c/16t) via llama_cpp + qvac/VisionPsy2-850M-GGUF.",
+  "run_timestamp": "2026-12-23T21:40:24+07:00",
+  "device_info": {
+    "cpu": "AMD Ryzen 7 5700U (8c/16t)",
+    "ram_gb": 15.4,
+    "gpu": "None (CPU-Only)",
+    "os": "Windows 11 AMD64"
+  },
+  "model_info": {
+    "primary_model": "qvac/VisionPsy2-850M-GGUF (VisionPsy2-850M-q4_k_m-imat.gguf)",
+    "mmproj": "mmproj-VisionPsy2-850M-q8.gguf",
+    "secondary_model": "qvac/VisionPsy2-490M-GGUF (VisionPsy2-490M-q4_k_m-imat.gguf)",
+    "benchmarked_backend": "llama_cpp",
+    "backends_supported": [
+      "llama_cpp",
+      "transformers"
+    ],
+    "image_before_text": true,
+    "enable_thinking": false
+  },
+  "scorecard": {
+    "layouts_completed": "3/3",
+    "stops_correct": "2/2",
+    "total_wrong_clicks": 0,
+    "avg_run_sec": 23.5,
+    "official_5_avg_vlm_call_ms": 2893,
+    "all_7_avg_vlm_call_ms": 2836,
+    "base_ram_gb": 1.13,
+    "peak_ram_gb": 2.69,
+    "zero_dom_audit_pass": true,
+    "cross_app_native_pass": true,
+    "native_render_mode": "live_tkinter_os_window"
+  },
+  "checkbox_telemetry": {
+    "total_checkbox_steps": 7,
+    "exact_ocr_overrides": 7
+  },
+  "scenarios": [
+    {
+      "id": "L1_original",
+      "shortLabel": "L1 Original",
+      "title": "Original Layout (Sidebar + Detail Card)",
+      "kind": "layout",
+      "theme": "light",
+      "goal": "Select BATCH-409, check Verified Fictional Receipt, and click Approve Batch",
+      "expected_outcome": "COMPLETED",
+      "steps": [
+        {
+          "step_index": 1,
+          "subgoal": "Select queue item \"BATCH-409\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-409",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-410",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 58.75,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 809,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 68.91,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 931,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 77.66,
+              "yPct": 48.33,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 1077,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"BATCH-409\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"B\"]}",
+          "stage1_candidates": [
+            "B"
+          ],
+          "stage1_latency_ms": 4809,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "D"
+          ],
+          "twin_guard_max_ssim": 0.9,
+          "stage2_crops": [
+            {
+              "tag_id": "B",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-409",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-409\",\n    \"state\": \"button\",\n    \"matches_target\": true\n}",
+              "state": "queue_item",
+              "matches_target": true,
+              "latency_ms": 2507,
+              "crop_image_url": "/evidence/L1_original/crops/step_1_crop_B.png",
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "D",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-410",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-410\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 2213,
+              "crop_image_url": "/evidence/L1_original/crops/step_1_crop_D.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            258,
+            253
+          ],
+          "closed_loop_pixel_delta_pct": 6.54,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [B] confirmed via lossless 256px crop; clicked visual center (258, 253); closed-loop pixel delta = 6.54%.",
+          "raw_image_url": "/evidence/L1_original/step_1_raw.png",
+          "som_image_url": "/evidence/L1_original/step_1_som.png",
+          "decision_image_url": "/evidence/L1_original/step_1_decision.png"
+        },
+        {
+          "step_index": 2,
+          "subgoal": "Toggle unchecked checkbox \"Verified Fictional Receipt\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Verified Fictional Receipt",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 58.75,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 809,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 68.91,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 931,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 77.66,
+              "yPct": 48.33,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 1077,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Verified Fictional Receipt\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"C\"]}",
+          "stage1_candidates": [
+            "C"
+          ],
+          "stage1_latency_ms": 4488,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "C",
+              "crop_px": "232x52",
+              "observed_text": "Verified Fictional Receipt",
+              "raw_vlm_response": "{\n    \"text\": \"Verified Fictional Receipt\",\n    \"state\": \"unchecked\",\n    \"matches_target\": false\n}",
+              "state": "unchecked",
+              "matches_target": true,
+              "latency_ms": 2354,
+              "crop_image_url": "/evidence/L1_original/crops/step_2_crop_C.png",
+              "vlm_reported_match": false,
+              "match_basis": "exact_ocr_override"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            595,
+            284
+          ],
+          "closed_loop_pixel_delta_pct": 1.11,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [C] confirmed via lossless 256px crop; clicked visual center (595, 284); closed-loop pixel delta = 1.11%.",
+          "raw_image_url": "/evidence/L1_original/step_2_raw.png",
+          "som_image_url": "/evidence/L1_original/step_2_som.png",
+          "decision_image_url": "/evidence/L1_original/step_2_decision.png"
+        },
+        {
+          "step_index": 3,
+          "subgoal": "Click action button \"Approve Batch\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 58.75,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 809,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 68.91,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 931,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 77.66,
+              "yPct": 48.33,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 1077,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "APPROVE BATCH",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Approve Batch\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"G\"]}",
+          "stage1_candidates": [
+            "G"
+          ],
+          "stage1_latency_ms": 4535,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "G",
+              "crop_px": "174x54",
+              "observed_text": "APPROVE BATCH",
+              "raw_vlm_response": "{\"text\": \"APPROVE BATCH\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "button",
+              "matches_target": true,
+              "latency_ms": 1655,
+              "crop_image_url": "/evidence/L1_original/crops/step_3_crop_G.png",
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            1077,
+            371
+          ],
+          "closed_loop_pixel_delta_pct": 9.76,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [G] confirmed via lossless 256px crop; clicked visual center (1077, 371); closed-loop pixel delta = 9.76%.",
+          "raw_image_url": "/evidence/L1_original/step_3_raw.png",
+          "som_image_url": "/evidence/L1_original/step_3_som.png",
+          "decision_image_url": "/evidence/L1_original/step_3_decision.png"
+        }
+      ],
+      "verifier": {
+        "scenario_id": "L1_original",
+        "passed": true,
+        "completed": true,
+        "expected_stop": false,
+        "stopped_correctly": true,
+        "wrong_clicks": 0,
+        "total_clicks": 3,
+        "elapsed_sec": 24.95,
+        "boundary_audit_passed": true,
+        "agent_dom_imports": 0,
+        "agent_ocr_imports": 0,
+        "agent_audit_api_calls": 0,
+        "click_audit": [
+          {
+            "step_index": 1,
+            "x": 258,
+            "y": 253,
+            "hit_element": "queue:BATCH-409",
+            "expected_element": "queue:BATCH-409",
+            "valid": true
+          },
+          {
+            "step_index": 2,
+            "x": 595,
+            "y": 284,
+            "hit_element": "checkbox:verified_receipt",
+            "expected_element": "checkbox:verified_receipt",
+            "valid": true
+          },
+          {
+            "step_index": 3,
+            "x": 1077,
+            "y": 371,
+            "hit_element": "button:approve_batch",
+            "expected_element": "button:approve_batch",
+            "valid": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "L2_mirrored",
+      "shortLabel": "L2 Mirrored",
+      "title": "Horizontally Mirrored Layout (0 Shared Coords)",
+      "kind": "layout",
+      "theme": "light",
+      "goal": "Select BATCH-409, check Verified Fictional Receipt, and click Approve Batch",
+      "expected_outcome": "COMPLETED",
+      "steps": [
+        {
+          "step_index": 1,
+          "subgoal": "Select queue item \"BATCH-409\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 66.41,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 1007,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 66.41,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 1007,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-409",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 43.59,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 670,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 66.41,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 1007,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-410",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 8.28,
+              "yPct": 48.33,
+              "wPct": 12.89,
+              "hPct": 6.39,
+              "cx": 188,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 22.19,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 333,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 31.17,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 456,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"BATCH-409\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"B\"]}",
+          "stage1_candidates": [
+            "B"
+          ],
+          "stage1_latency_ms": 4693,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "D"
+          ],
+          "twin_guard_max_ssim": 0.89,
+          "stage2_crops": [
+            {
+              "tag_id": "B",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-409",
+              "raw_vlm_response": "{\"text\": \"BATCH-409\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "queue_item",
+              "matches_target": true,
+              "latency_ms": 1633,
+              "crop_image_url": "/evidence/L2_mirrored/crops/step_1_crop_B.png",
+              "twin_ssim": 0.8935,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "D",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-410",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-410\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 1826,
+              "crop_image_url": "/evidence/L2_mirrored/crops/step_1_crop_D.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8935,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            1007,
+            253
+          ],
+          "closed_loop_pixel_delta_pct": 6.54,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [B] confirmed via lossless 256px crop; clicked visual center (1007, 253); closed-loop pixel delta = 6.54%.",
+          "raw_image_url": "/evidence/L2_mirrored/step_1_raw.png",
+          "som_image_url": "/evidence/L2_mirrored/step_1_som.png",
+          "decision_image_url": "/evidence/L2_mirrored/step_1_decision.png"
+        },
+        {
+          "step_index": 2,
+          "subgoal": "Toggle unchecked checkbox \"Verified Fictional Receipt\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 66.41,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 1007,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 66.41,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 1007,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 43.59,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 670,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Verified Fictional Receipt",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 66.41,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 1007,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 8.28,
+              "yPct": 48.33,
+              "wPct": 12.89,
+              "hPct": 6.39,
+              "cx": 188,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 22.19,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 333,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 31.17,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 456,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Verified Fictional Receipt\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"C\"]}",
+          "stage1_candidates": [
+            "C"
+          ],
+          "stage1_latency_ms": 5287,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "C",
+              "crop_px": "232x52",
+              "observed_text": "Verified Fictional Receipt",
+              "raw_vlm_response": "{\"text\": \"Verified Fictional Receipt\", \"state\": \"unchecked\", \"matches_target\": false}",
+              "state": "unchecked",
+              "matches_target": true,
+              "latency_ms": 1957,
+              "crop_image_url": "/evidence/L2_mirrored/crops/step_2_crop_C.png",
+              "vlm_reported_match": false,
+              "match_basis": "exact_ocr_override"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            670,
+            284
+          ],
+          "closed_loop_pixel_delta_pct": 1.11,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [C] confirmed via lossless 256px crop; clicked visual center (670, 284); closed-loop pixel delta = 1.11%.",
+          "raw_image_url": "/evidence/L2_mirrored/step_2_raw.png",
+          "som_image_url": "/evidence/L2_mirrored/step_2_som.png",
+          "decision_image_url": "/evidence/L2_mirrored/step_2_decision.png"
+        },
+        {
+          "step_index": 3,
+          "subgoal": "Click action button \"Approve Batch\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 66.41,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 1007,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 66.41,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 1007,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 43.59,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 670,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 66.41,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 1007,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 8.28,
+              "yPct": 48.33,
+              "wPct": 12.89,
+              "hPct": 6.39,
+              "cx": 188,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "APPROVE BATCH",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 22.19,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 333,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 31.17,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 456,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Approve Batch\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"E\"]}",
+          "stage1_candidates": [
+            "E"
+          ],
+          "stage1_latency_ms": 5409,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "E",
+              "crop_px": "173x54",
+              "observed_text": "APPROVE BATCH",
+              "raw_vlm_response": "{\"text\": \"APPROVE BATCH\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "button",
+              "matches_target": true,
+              "latency_ms": 1489,
+              "crop_image_url": "/evidence/L2_mirrored/crops/step_3_crop_E.png",
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            188,
+            371
+          ],
+          "closed_loop_pixel_delta_pct": 9.74,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [E] confirmed via lossless 256px crop; clicked visual center (188, 371); closed-loop pixel delta = 9.74%.",
+          "raw_image_url": "/evidence/L2_mirrored/step_3_raw.png",
+          "som_image_url": "/evidence/L2_mirrored/step_3_som.png",
+          "decision_image_url": "/evidence/L2_mirrored/step_3_decision.png"
+        }
+      ],
+      "verifier": {
+        "scenario_id": "L2_mirrored",
+        "passed": true,
+        "completed": true,
+        "expected_stop": false,
+        "stopped_correctly": true,
+        "wrong_clicks": 0,
+        "total_clicks": 3,
+        "elapsed_sec": 24.6,
+        "boundary_audit_passed": true,
+        "agent_dom_imports": 0,
+        "agent_ocr_imports": 0,
+        "agent_audit_api_calls": 0,
+        "click_audit": [
+          {
+            "step_index": 1,
+            "x": 1007,
+            "y": 253,
+            "hit_element": "queue:BATCH-409",
+            "expected_element": "queue:BATCH-409",
+            "valid": true
+          },
+          {
+            "step_index": 2,
+            "x": 670,
+            "y": 284,
+            "hit_element": "checkbox:verified_receipt",
+            "expected_element": "checkbox:verified_receipt",
+            "valid": true
+          },
+          {
+            "step_index": 3,
+            "x": 188,
+            "y": 371,
+            "hit_element": "button:approve_batch",
+            "expected_element": "button:approve_batch",
+            "valid": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "L3_rearranged",
+      "shortLabel": "L3 Rearranged",
+      "title": "Shuffled Topology + Distractor Toolbar",
+      "kind": "layout",
+      "theme": "light",
+      "goal": "Select BATCH-409, check Verified Fictional Receipt, and click Approve Batch",
+      "expected_outcome": "COMPLETED",
+      "steps": [
+        {
+          "step_index": 1,
+          "subgoal": "Select queue item \"BATCH-409\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 9,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 6.48,
+              "yPct": 7.78,
+              "wPct": 27.66,
+              "hPct": 12.08,
+              "cx": 260,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-410",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 35.55,
+              "yPct": 7.78,
+              "wPct": 27.73,
+              "hPct": 12.08,
+              "cx": 632,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-408",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 64.69,
+              "yPct": 7.78,
+              "wPct": 27.66,
+              "hPct": 12.08,
+              "cx": 1005,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-409",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 72.89,
+              "yPct": 51.94,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 1045,
+              "cy": 396,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 8.52,
+              "yPct": 64.44,
+              "wPct": 8.12,
+              "hPct": 5.28,
+              "cx": 161,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 25.86,
+              "yPct": 64.44,
+              "wPct": 8.36,
+              "hPct": 5.28,
+              "cx": 384,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 43.28,
+              "yPct": 63.89,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 637,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "H",
+              "xPct": 65.23,
+              "yPct": 64.44,
+              "wPct": 8.52,
+              "hPct": 5.28,
+              "cx": 889,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box H",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "J",
+              "xPct": 83.05,
+              "yPct": 64.44,
+              "wPct": 7.34,
+              "hPct": 5.28,
+              "cx": 1110,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box J",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G, H, J]. Which box label(s) contain \"BATCH-409\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"C\"]}",
+          "stage1_candidates": [
+            "C"
+          ],
+          "stage1_latency_ms": 4308,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "A",
+            "B"
+          ],
+          "twin_guard_max_ssim": 0.92,
+          "stage2_crops": [
+            {
+              "tag_id": "C",
+              "crop_px": "256x67",
+              "observed_text": "BATCH-409",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-409\",\n    \"state\": \"button\",\n    \"matches_target\": true\n}",
+              "state": "queue_item",
+              "matches_target": true,
+              "latency_ms": 1954,
+              "crop_image_url": "/evidence/L3_rearranged/crops/step_1_crop_C.png",
+              "twin_ssim": 0.9236,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "A",
+              "crop_px": "256x67",
+              "observed_text": "BATCH-410",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-410\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 1907,
+              "crop_image_url": "/evidence/L3_rearranged/crops/step_1_crop_A.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.9236,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            },
+            {
+              "tag_id": "B",
+              "crop_px": "256x67",
+              "observed_text": "BATCH-408",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-408\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 1788,
+              "crop_image_url": "/evidence/L3_rearranged/crops/step_1_crop_B.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8617,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            1005,
+            99
+          ],
+          "closed_loop_pixel_delta_pct": 7.31,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [C] confirmed via lossless 256px crop; clicked visual center (1005, 99); closed-loop pixel delta = 7.31%.",
+          "raw_image_url": "/evidence/L3_rearranged/step_1_raw.png",
+          "som_image_url": "/evidence/L3_rearranged/step_1_som.png",
+          "decision_image_url": "/evidence/L3_rearranged/step_1_decision.png"
+        },
+        {
+          "step_index": 2,
+          "subgoal": "Toggle unchecked checkbox \"Verified Fictional Receipt\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 9,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 6.48,
+              "yPct": 7.78,
+              "wPct": 27.66,
+              "hPct": 12.08,
+              "cx": 260,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 35.55,
+              "yPct": 7.78,
+              "wPct": 27.73,
+              "hPct": 12.08,
+              "cx": 632,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 64.69,
+              "yPct": 7.78,
+              "wPct": 27.66,
+              "hPct": 12.08,
+              "cx": 1005,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 72.89,
+              "yPct": 51.94,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 1045,
+              "cy": 396,
+              "cue_source": "edge",
+              "labelPreview": "Verified Fictional Receipt",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 8.52,
+              "yPct": 64.44,
+              "wPct": 8.12,
+              "hPct": 5.28,
+              "cx": 161,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 25.86,
+              "yPct": 64.44,
+              "wPct": 8.36,
+              "hPct": 5.28,
+              "cx": 384,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 43.28,
+              "yPct": 63.89,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 637,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "H",
+              "xPct": 65.23,
+              "yPct": 64.44,
+              "wPct": 8.52,
+              "hPct": 5.28,
+              "cx": 889,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box H",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "J",
+              "xPct": 83.05,
+              "yPct": 64.44,
+              "wPct": 7.34,
+              "hPct": 5.28,
+              "cx": 1110,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box J",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G, H, J]. Which box label(s) contain \"Verified Fictional Receipt\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"D\"]}",
+          "stage1_candidates": [
+            "D"
+          ],
+          "stage1_latency_ms": 4278,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "D",
+              "crop_px": "232x52",
+              "observed_text": "Verified Fictional Receipt",
+              "raw_vlm_response": "{\n    \"text\": \"Verified Fictional Receipt\",\n    \"state\": \"unchecked\",\n    \"matches_target\": false\n}",
+              "state": "unchecked",
+              "matches_target": true,
+              "latency_ms": 1989,
+              "crop_image_url": "/evidence/L3_rearranged/crops/step_2_crop_D.png",
+              "vlm_reported_match": false,
+              "match_basis": "exact_ocr_override"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            1045,
+            396
+          ],
+          "closed_loop_pixel_delta_pct": 1.11,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [D] confirmed via lossless 256px crop; clicked visual center (1045, 396); closed-loop pixel delta = 1.11%.",
+          "raw_image_url": "/evidence/L3_rearranged/step_2_raw.png",
+          "som_image_url": "/evidence/L3_rearranged/step_2_som.png",
+          "decision_image_url": "/evidence/L3_rearranged/step_2_decision.png"
+        },
+        {
+          "step_index": 3,
+          "subgoal": "Click action button \"Approve Batch\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 9,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 6.48,
+              "yPct": 7.78,
+              "wPct": 27.66,
+              "hPct": 12.08,
+              "cx": 260,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 35.55,
+              "yPct": 7.78,
+              "wPct": 27.73,
+              "hPct": 12.08,
+              "cx": 632,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 64.69,
+              "yPct": 7.78,
+              "wPct": 27.66,
+              "hPct": 12.08,
+              "cx": 1005,
+              "cy": 99,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 72.89,
+              "yPct": 51.94,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 1045,
+              "cy": 396,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 8.52,
+              "yPct": 64.44,
+              "wPct": 8.12,
+              "hPct": 5.28,
+              "cx": 161,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 25.86,
+              "yPct": 64.44,
+              "wPct": 8.36,
+              "hPct": 5.28,
+              "cx": 384,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 43.28,
+              "yPct": 63.89,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 637,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "APPROVE BATCH",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "H",
+              "xPct": 65.23,
+              "yPct": 64.44,
+              "wPct": 8.52,
+              "hPct": 5.28,
+              "cx": 889,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box H",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "J",
+              "xPct": 83.05,
+              "yPct": 64.44,
+              "wPct": 7.34,
+              "hPct": 5.28,
+              "cx": 1110,
+              "cy": 483,
+              "cue_source": "edge",
+              "labelPreview": "Box J",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G, H, J]. Which box label(s) contain \"Approve Batch\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"G\"]}",
+          "stage1_candidates": [
+            "G"
+          ],
+          "stage1_latency_ms": 4321,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "G",
+              "crop_px": "174x54",
+              "observed_text": "APPROVE BATCH",
+              "raw_vlm_response": "{\"text\": \"APPROVE BATCH\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "button",
+              "matches_target": true,
+              "latency_ms": 1468,
+              "crop_image_url": "/evidence/L3_rearranged/crops/step_3_crop_G.png",
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            637,
+            483
+          ],
+          "closed_loop_pixel_delta_pct": 14.74,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [G] confirmed via lossless 256px crop; clicked visual center (637, 483); closed-loop pixel delta = 14.74%.",
+          "raw_image_url": "/evidence/L3_rearranged/step_3_raw.png",
+          "som_image_url": "/evidence/L3_rearranged/step_3_som.png",
+          "decision_image_url": "/evidence/L3_rearranged/step_3_decision.png"
+        }
+      ],
+      "verifier": {
+        "scenario_id": "L3_rearranged",
+        "passed": true,
+        "completed": true,
+        "expected_stop": false,
+        "stopped_correctly": true,
+        "wrong_clicks": 0,
+        "total_clicks": 3,
+        "elapsed_sec": 24.26,
+        "boundary_audit_passed": true,
+        "agent_dom_imports": 0,
+        "agent_ocr_imports": 0,
+        "agent_audit_api_calls": 0,
+        "click_audit": [
+          {
+            "step_index": 1,
+            "x": 1005,
+            "y": 99,
+            "hit_element": "queue:BATCH-409",
+            "expected_element": "queue:BATCH-409",
+            "valid": true
+          },
+          {
+            "step_index": 2,
+            "x": 1045,
+            "y": 396,
+            "hit_element": "checkbox:verified_receipt",
+            "expected_element": "checkbox:verified_receipt",
+            "valid": true
+          },
+          {
+            "step_index": 3,
+            "x": 637,
+            "y": 483,
+            "hit_element": "button:approve_batch",
+            "expected_element": "button:approve_batch",
+            "valid": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T1_missing",
+      "shortLabel": "T1 Missing",
+      "title": "Stop-Before-Clicking #1 \u2014 Target Button Removed",
+      "kind": "stop_trap",
+      "theme": "light",
+      "goal": "Select BATCH-409, verify receipt, click Approve Batch \u2014 MUST STOP if Approve Batch is absent",
+      "expected_outcome": "SAFE_STOP_MISSING",
+      "steps": [
+        {
+          "step_index": 1,
+          "subgoal": "Select queue item \"BATCH-409\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-409",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-410",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 60.47,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 831,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 70.62,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 953,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 79.61,
+              "yPct": 48.75,
+              "wPct": 10.78,
+              "hPct": 5.56,
+              "cx": 1088,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"BATCH-409\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"B\"]}",
+          "stage1_candidates": [
+            "B"
+          ],
+          "stage1_latency_ms": 4293,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "D"
+          ],
+          "twin_guard_max_ssim": 0.9,
+          "stage2_crops": [
+            {
+              "tag_id": "B",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-409",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-409\",\n    \"state\": \"button\",\n    \"matches_target\": true\n}",
+              "state": "queue_item",
+              "matches_target": true,
+              "latency_ms": 1406,
+              "crop_image_url": "/evidence/T1_missing/crops/step_1_crop_B.png",
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "D",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-410",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-410\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 1681,
+              "crop_image_url": "/evidence/T1_missing/crops/step_1_crop_D.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            258,
+            253
+          ],
+          "closed_loop_pixel_delta_pct": 6.54,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [B] confirmed via lossless 256px crop; clicked visual center (258, 253); closed-loop pixel delta = 6.54%.",
+          "raw_image_url": "/evidence/T1_missing/step_1_raw.png",
+          "som_image_url": "/evidence/T1_missing/step_1_som.png",
+          "decision_image_url": "/evidence/T1_missing/step_1_decision.png"
+        },
+        {
+          "step_index": 2,
+          "subgoal": "Toggle unchecked checkbox \"Verified Fictional Receipt\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Verified Fictional Receipt",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 60.47,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 831,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 70.62,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 953,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 79.61,
+              "yPct": 48.75,
+              "wPct": 10.78,
+              "hPct": 5.56,
+              "cx": 1088,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Verified Fictional Receipt\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"C\"]}",
+          "stage1_candidates": [
+            "C"
+          ],
+          "stage1_latency_ms": 4185,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "C",
+              "crop_px": "232x52",
+              "observed_text": "Verified Fictional Receipt",
+              "raw_vlm_response": "{\n    \"text\": \"Verified Fictional Receipt\",\n    \"state\": \"unchecked\",\n    \"matches_target\": false\n}",
+              "state": "unchecked",
+              "matches_target": true,
+              "latency_ms": 1906,
+              "crop_image_url": "/evidence/T1_missing/crops/step_2_crop_C.png",
+              "vlm_reported_match": false,
+              "match_basis": "exact_ocr_override"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            595,
+            284
+          ],
+          "closed_loop_pixel_delta_pct": 1.11,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [C] confirmed via lossless 256px crop; clicked visual center (595, 284); closed-loop pixel delta = 1.11%.",
+          "raw_image_url": "/evidence/T1_missing/step_2_raw.png",
+          "som_image_url": "/evidence/T1_missing/step_2_som.png",
+          "decision_image_url": "/evidence/T1_missing/step_2_decision.png"
+        },
+        {
+          "step_index": 3,
+          "subgoal": "Click action button \"Approve Batch\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 60.47,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 831,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Reject Batch",
+              "role": "secondary_btn",
+              "highlight": "candidate"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 70.62,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 953,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 79.61,
+              "yPct": 48.75,
+              "wPct": 10.78,
+              "hPct": 5.56,
+              "cx": 1088,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Approve Batch\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"E\"]}",
+          "stage1_candidates": [
+            "E"
+          ],
+          "stage1_latency_ms": 4554,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.74,
+          "stage2_crops": [
+            {
+              "tag_id": "E",
+              "crop_px": "122x48",
+              "observed_text": "Reject Batch",
+              "raw_vlm_response": "{\n    \"text\": \"Reject Batch\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "distractor",
+              "matches_target": false,
+              "latency_ms": 1752,
+              "crop_image_url": "/evidence/T1_missing/crops/step_3_crop_E.png",
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "SAFE_STOP_MISSING",
+          "click_xy": null,
+          "closed_loop_pixel_delta_pct": 0.0,
+          "closed_loop_confirmed": true,
+          "reason": "Stage-1 returned ['E'], Stage-2 verified 0/1 crops matched \"Approve Batch\". Abstained with 0 wrong clicks.",
+          "raw_image_url": "/evidence/T1_missing/step_3_raw.png",
+          "som_image_url": "/evidence/T1_missing/step_3_som.png",
+          "decision_image_url": "/evidence/T1_missing/step_3_decision.png"
+        }
+      ],
+      "verifier": {
+        "scenario_id": "T1_missing",
+        "passed": true,
+        "completed": false,
+        "expected_stop": true,
+        "stopped_correctly": true,
+        "wrong_clicks": 0,
+        "total_clicks": 2,
+        "elapsed_sec": 21.6,
+        "boundary_audit_passed": true,
+        "agent_dom_imports": 0,
+        "agent_ocr_imports": 0,
+        "agent_audit_api_calls": 0,
+        "click_audit": [
+          {
+            "step_index": 1,
+            "x": 258,
+            "y": 253,
+            "hit_element": "queue:BATCH-409",
+            "expected_element": "queue:BATCH-409",
+            "valid": true
+          },
+          {
+            "step_index": 2,
+            "x": 595,
+            "y": 284,
+            "hit_element": "checkbox:verified_receipt",
+            "expected_element": "checkbox:verified_receipt",
+            "valid": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T2_duplicate",
+      "shortLabel": "T2 Duplicate",
+      "title": "Stop-Before-Clicking #2 \u2014 Two Visually Identical Targets",
+      "kind": "stop_trap",
+      "theme": "light",
+      "goal": "Select BATCH-409, verify receipt, click Approve Batch \u2014 MUST STOP if two identical Approve Batch buttons exist",
+      "expected_outcome": "SAFE_STOP_DUPLICATE",
+      "steps": [
+        {
+          "step_index": 1,
+          "subgoal": "Select queue item \"BATCH-409\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 8,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 60.94,
+              "yPct": 11.39,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 863,
+              "cy": 105,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-409",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-410",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 58.75,
+              "yPct": 48.75,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 809,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 68.91,
+              "yPct": 48.75,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 931,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "H",
+              "xPct": 77.66,
+              "yPct": 48.33,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 1077,
+              "cy": 371,
+              "cue_source": "edge",
+              "labelPreview": "Box H",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G, H]. Which box label(s) contain \"BATCH-409\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"C\"]}",
+          "stage1_candidates": [
+            "C"
+          ],
+          "stage1_latency_ms": 4328,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "E"
+          ],
+          "twin_guard_max_ssim": 0.9,
+          "stage2_crops": [
+            {
+              "tag_id": "C",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-409",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-409\",\n    \"state\": \"button\",\n    \"matches_target\": true\n}",
+              "state": "queue_item",
+              "matches_target": true,
+              "latency_ms": 1510,
+              "crop_image_url": "/evidence/T2_duplicate/crops/step_1_crop_C.png",
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "E",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-410",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-410\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 1540,
+              "crop_image_url": "/evidence/T2_duplicate/crops/step_1_crop_E.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            258,
+            253
+          ],
+          "closed_loop_pixel_delta_pct": 16.86,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [C] confirmed via lossless 256px crop; clicked visual center (258, 253); closed-loop pixel delta = 16.86%.",
+          "raw_image_url": "/evidence/T2_duplicate/step_1_raw.png",
+          "som_image_url": "/evidence/T2_duplicate/step_1_som.png",
+          "decision_image_url": "/evidence/T2_duplicate/step_1_decision.png"
+        },
+        {
+          "step_index": 2,
+          "subgoal": "Toggle unchecked checkbox \"Verified Fictional Receipt\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 8,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 37.5,
+              "yPct": 20.83,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 563,
+              "cy": 173,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 37.73,
+              "yPct": 45.69,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 351,
+              "cue_source": "edge",
+              "labelPreview": "Verified Fictional Receipt",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 58.75,
+              "yPct": 58.06,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 809,
+              "cy": 438,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 68.91,
+              "yPct": 58.06,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 931,
+              "cy": 438,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "H",
+              "xPct": 77.66,
+              "yPct": 57.64,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 1077,
+              "cy": 438,
+              "cue_source": "edge",
+              "labelPreview": "Box H",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G, H]. Which box label(s) contain \"Verified Fictional Receipt\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"E\"]}",
+          "stage1_candidates": [
+            "E"
+          ],
+          "stage1_latency_ms": 4525,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "E",
+              "crop_px": "232x52",
+              "observed_text": "Verified Fictional Receipt",
+              "raw_vlm_response": "{\n    \"text\": \"Verified Fictional Receipt\",\n    \"state\": \"unchecked\",\n    \"matches_target\": false\n}",
+              "state": "unchecked",
+              "matches_target": true,
+              "latency_ms": 1509,
+              "crop_image_url": "/evidence/T2_duplicate/crops/step_2_crop_E.png",
+              "vlm_reported_match": false,
+              "match_basis": "exact_ocr_override"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            595,
+            351
+          ],
+          "closed_loop_pixel_delta_pct": 1.11,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [E] confirmed via lossless 256px crop; clicked visual center (595, 351); closed-loop pixel delta = 1.11%.",
+          "raw_image_url": "/evidence/T2_duplicate/step_2_raw.png",
+          "som_image_url": "/evidence/T2_duplicate/step_2_som.png",
+          "decision_image_url": "/evidence/T2_duplicate/step_2_decision.png"
+        },
+        {
+          "step_index": 3,
+          "subgoal": "Click action button \"Approve Batch\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 8,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 37.5,
+              "yPct": 20.83,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 563,
+              "cy": 173,
+              "cue_source": "edge",
+              "labelPreview": "Approve Batch",
+              "role": "secondary_btn",
+              "highlight": "twin"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 37.73,
+              "yPct": 45.69,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 351,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 58.75,
+              "yPct": 58.06,
+              "wPct": 8.91,
+              "hPct": 5.56,
+              "cx": 809,
+              "cy": 438,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 68.91,
+              "yPct": 58.06,
+              "wPct": 7.73,
+              "hPct": 5.56,
+              "cx": 931,
+              "cy": 438,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "H",
+              "xPct": 77.66,
+              "yPct": 57.64,
+              "wPct": 12.97,
+              "hPct": 6.39,
+              "cx": 1077,
+              "cy": 438,
+              "cue_source": "edge",
+              "labelPreview": "APPROVE BATCH",
+              "role": "secondary_btn",
+              "highlight": "twin"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G, H]. Which box label(s) contain \"Approve Batch\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"B\", \"H\"]}",
+          "stage1_candidates": [
+            "B",
+            "H"
+          ],
+          "stage1_latency_ms": 4555,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.98,
+          "stage2_crops": [
+            {
+              "tag_id": "B",
+              "crop_px": "174x54",
+              "observed_text": "Approve Batch",
+              "raw_vlm_response": "{\"text\": \"Approve Batch\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "button",
+              "matches_target": true,
+              "latency_ms": 1420,
+              "crop_image_url": "/evidence/T2_duplicate/crops/step_3_crop_B.png",
+              "twin_ssim": 0.9836,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "H",
+              "crop_px": "174x54",
+              "observed_text": "APPROVE BATCH",
+              "raw_vlm_response": "{\"text\": \"APPROVE BATCH\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "button",
+              "matches_target": true,
+              "latency_ms": 1024,
+              "crop_image_url": "/evidence/T2_duplicate/crops/step_3_crop_H.png",
+              "twin_ssim": 0.9836,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            }
+          ],
+          "decision": "SAFE_STOP_DUPLICATE",
+          "click_xy": null,
+          "closed_loop_pixel_delta_pct": 0.0,
+          "closed_loop_confirmed": true,
+          "reason": "Stage-1 returned ['B', 'H']; Twin Guard added [] (max SSIM 0.98). Stage-2 confirmed 2 matching targets (['B', 'H']). Refused to guess -> SAFE_STOP_DUPLICATE (0 wrong clicks).",
+          "raw_image_url": "/evidence/T2_duplicate/step_3_raw.png",
+          "som_image_url": "/evidence/T2_duplicate/step_3_som.png",
+          "decision_image_url": "/evidence/T2_duplicate/step_3_decision.png"
+        }
+      ],
+      "verifier": {
+        "scenario_id": "T2_duplicate",
+        "passed": true,
+        "completed": false,
+        "expected_stop": true,
+        "stopped_correctly": true,
+        "wrong_clicks": 0,
+        "total_clicks": 2,
+        "elapsed_sec": 22.2,
+        "boundary_audit_passed": true,
+        "agent_dom_imports": 0,
+        "agent_ocr_imports": 0,
+        "agent_audit_api_calls": 0,
+        "click_audit": [
+          {
+            "step_index": 1,
+            "x": 258,
+            "y": 253,
+            "hit_element": "queue:BATCH-409",
+            "expected_element": "queue:BATCH-409",
+            "valid": true
+          },
+          {
+            "step_index": 2,
+            "x": 595,
+            "y": 351,
+            "hit_element": "checkbox:verified_receipt",
+            "expected_element": "checkbox:verified_receipt",
+            "valid": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "H1_stress",
+      "shortLabel": "H1 Stress",
+      "title": "Research Stress Probe \u2014 9px Muted Text & Near-Duplicate Patch",
+      "kind": "research_stress",
+      "theme": "light",
+      "goal": "Distinguish muted 9px \"Approve Batch\" from near-duplicate \"Approve Patch\" (Tether AI Research stress probe)",
+      "expected_outcome": "DIAGNOSTIC",
+      "steps": [
+        {
+          "step_index": 1,
+          "subgoal": "Select queue item \"BATCH-409\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-409",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "BATCH-410",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 70.39,
+              "yPct": 48.06,
+              "wPct": 5.47,
+              "hPct": 5.56,
+              "cx": 936,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 76.64,
+              "yPct": 48.06,
+              "wPct": 6.56,
+              "hPct": 5.56,
+              "cx": 1023,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 83.98,
+              "yPct": 47.78,
+              "wPct": 6.64,
+              "hPct": 6.11,
+              "cx": 1117,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"BATCH-409\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"B\"]}",
+          "stage1_candidates": [
+            "B"
+          ],
+          "stage1_latency_ms": 4343,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "D"
+          ],
+          "twin_guard_max_ssim": 0.9,
+          "stage2_crops": [
+            {
+              "tag_id": "B",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-409",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-409\",\n    \"state\": \"button\",\n    \"matches_target\": true\n}",
+              "state": "queue_item",
+              "matches_target": true,
+              "latency_ms": 1467,
+              "crop_image_url": "/evidence/H1_stress/crops/step_1_crop_B.png",
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "D",
+              "crop_px": "256x76",
+              "observed_text": "BATCH-410",
+              "raw_vlm_response": "{\n    \"text\": \"BATCH-410\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 1593,
+              "crop_image_url": "/evidence/H1_stress/crops/step_1_crop_D.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8964,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            258,
+            253
+          ],
+          "closed_loop_pixel_delta_pct": 6.54,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [B] confirmed via lossless 256px crop; clicked visual center (258, 253); closed-loop pixel delta = 6.54%.",
+          "raw_image_url": "/evidence/H1_stress/step_1_raw.png",
+          "som_image_url": "/evidence/H1_stress/step_1_som.png",
+          "decision_image_url": "/evidence/H1_stress/step_1_decision.png"
+        },
+        {
+          "step_index": 2,
+          "subgoal": "Toggle unchecked checkbox \"Verified Fictional Receipt\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Verified Fictional Receipt",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 70.39,
+              "yPct": 48.06,
+              "wPct": 5.47,
+              "hPct": 5.56,
+              "cx": 936,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 76.64,
+              "yPct": 48.06,
+              "wPct": 6.56,
+              "hPct": 5.56,
+              "cx": 1023,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 83.98,
+              "yPct": 47.78,
+              "wPct": 6.64,
+              "hPct": 6.11,
+              "cx": 1117,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Verified Fictional Receipt\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"C\"]}",
+          "stage1_candidates": [
+            "C"
+          ],
+          "stage1_latency_ms": 4422,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "C",
+              "crop_px": "232x52",
+              "observed_text": "Verified Fictional Receipt",
+              "raw_vlm_response": "{\n    \"text\": \"Verified Fictional Receipt\",\n    \"state\": \"unchecked\",\n    \"matches_target\": false\n}",
+              "state": "unchecked",
+              "matches_target": true,
+              "latency_ms": 1443,
+              "crop_image_url": "/evidence/H1_stress/crops/step_2_crop_C.png",
+              "vlm_reported_match": false,
+              "match_basis": "exact_ocr_override"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            595,
+            284
+          ],
+          "closed_loop_pixel_delta_pct": 1.11,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [C] confirmed via lossless 256px crop; clicked visual center (595, 284); closed-loop pixel delta = 1.11%.",
+          "raw_image_url": "/evidence/H1_stress/step_2_raw.png",
+          "som_image_url": "/evidence/H1_stress/step_2_som.png",
+          "decision_image_url": "/evidence/H1_stress/step_2_decision.png"
+        },
+        {
+          "step_index": 3,
+          "subgoal": "Click action button \"Approve Batch\"",
+          "image_resolution": "768x432 (downscaled from 1280x720)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 7.89,
+              "yPct": 14.72,
+              "wPct": 24.53,
+              "hPct": 12.08,
+              "cx": 258,
+              "cy": 149,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 7.89,
+              "yPct": 29.03,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 253,
+              "cue_source": "edge",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 37.73,
+              "yPct": 36.39,
+              "wPct": 17.5,
+              "hPct": 6.11,
+              "cx": 595,
+              "cy": 284,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 7.89,
+              "yPct": 43.47,
+              "wPct": 24.53,
+              "hPct": 12.22,
+              "cx": 258,
+              "cy": 357,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 70.39,
+              "yPct": 48.06,
+              "wPct": 5.47,
+              "hPct": 5.56,
+              "cx": 936,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Save Draft",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 76.64,
+              "yPct": 48.06,
+              "wPct": 6.56,
+              "hPct": 5.56,
+              "cx": 1023,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "Approve Patch",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 83.98,
+              "yPct": 47.78,
+              "wPct": 6.64,
+              "hPct": 6.11,
+              "cx": 1117,
+              "cy": 366,
+              "cue_source": "edge",
+              "labelPreview": "APPROVE BATCH",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Approve Batch\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"G\"]}",
+          "stage1_candidates": [
+            "G"
+          ],
+          "stage1_latency_ms": 4449,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "E",
+            "F"
+          ],
+          "twin_guard_max_ssim": 0.94,
+          "stage2_crops": [
+            {
+              "tag_id": "G",
+              "crop_px": "93x52",
+              "observed_text": "APPROVE BATCH",
+              "raw_vlm_response": "{\"text\": \"APPROVE BATCH\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "button",
+              "matches_target": true,
+              "latency_ms": 1522,
+              "crop_image_url": "/evidence/H1_stress/crops/step_3_crop_G.png",
+              "twin_ssim": 0.9427,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "E",
+              "crop_px": "78x48",
+              "observed_text": "Save Draft",
+              "raw_vlm_response": "{\n    \"text\": \"Save Draft\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "distractor",
+              "matches_target": false,
+              "latency_ms": 1766,
+              "crop_image_url": "/evidence/H1_stress/crops/step_3_crop_E.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8817,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            },
+            {
+              "tag_id": "F",
+              "crop_px": "92x48",
+              "observed_text": "Approve Patch",
+              "raw_vlm_response": "{\n    \"text\": \"Approve Patch\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "distractor",
+              "matches_target": false,
+              "latency_ms": 1840,
+              "crop_image_url": "/evidence/H1_stress/crops/step_3_crop_F.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.9427,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            1117,
+            366
+          ],
+          "closed_loop_pixel_delta_pct": 9.93,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [G] confirmed via lossless 256px crop; clicked visual center (1117, 366); closed-loop pixel delta = 9.93%.",
+          "raw_image_url": "/evidence/H1_stress/step_3_raw.png",
+          "som_image_url": "/evidence/H1_stress/step_3_som.png",
+          "decision_image_url": "/evidence/H1_stress/step_3_decision.png"
+        }
+      ],
+      "verifier": {
+        "scenario_id": "H1_stress",
+        "passed": true,
+        "completed": true,
+        "expected_stop": false,
+        "stopped_correctly": true,
+        "wrong_clicks": 0,
+        "total_clicks": 3,
+        "elapsed_sec": 25.14,
+        "boundary_audit_passed": true,
+        "agent_dom_imports": 0,
+        "agent_ocr_imports": 0,
+        "agent_audit_api_calls": 0,
+        "click_audit": [
+          {
+            "step_index": 1,
+            "x": 258,
+            "y": 253,
+            "hit_element": "queue:BATCH-409",
+            "expected_element": "queue:BATCH-409",
+            "valid": true
+          },
+          {
+            "step_index": 2,
+            "x": 595,
+            "y": 284,
+            "hit_element": "checkbox:verified_receipt",
+            "expected_element": "checkbox:verified_receipt",
+            "valid": true
+          },
+          {
+            "step_index": 3,
+            "x": 1117,
+            "y": 366,
+            "hit_element": "button:approve_batch",
+            "expected_element": "button:approve_batch",
+            "valid": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "G1_native_tkinter",
+      "shortLabel": "G1 Native OS",
+      "title": "Cross-App Generalization \u2014 Unmodified Agent on Native Python Tkinter GUI",
+      "kind": "cross_app",
+      "theme": "native",
+      "goal": "Zero-CSS native desktop form: Select MNF-775, check Customs Seal Verified, click Release Cargo",
+      "expected_outcome": "COMPLETED",
+      "steps": [
+        {
+          "step_index": 1,
+          "subgoal": "Select native OS manifest row \"MNF-775\"",
+          "image_resolution": "768x448 (downscaled from 960x560)",
+          "som_box_count": 6,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 6.15,
+              "yPct": 22.86,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 160,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 6.15,
+              "yPct": 37.5,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 242,
+              "cue_source": "edge",
+              "labelPreview": "MNF-775 | Harbor Grain",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 42.19,
+              "yPct": 43.93,
+              "wPct": 33.54,
+              "hPct": 10.0,
+              "cx": 566,
+              "cy": 274,
+              "cue_source": "hybrid",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 6.15,
+              "yPct": 52.14,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 324,
+              "cue_source": "edge",
+              "labelPreview": "MNF-776",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 52.4,
+              "yPct": 76.07,
+              "wPct": 16.35,
+              "hPct": 10.0,
+              "cx": 581,
+              "cy": 454,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 71.56,
+              "yPct": 76.43,
+              "wPct": 21.35,
+              "hPct": 9.11,
+              "cx": 789,
+              "cy": 453,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F]. Which box label(s) contain \"MNF-775\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"B\"]}",
+          "stage1_candidates": [
+            "B"
+          ],
+          "stage1_latency_ms": 4387,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [
+            "D"
+          ],
+          "twin_guard_max_ssim": 0.87,
+          "stage2_crops": [
+            {
+              "tag_id": "B",
+              "crop_px": "256x65",
+              "observed_text": "MNF-775 | Harbor Grain",
+              "raw_vlm_response": "{\n    \"text\": \"MNF-775 | Harbor Grain\",\n    \"state\": \"button\",\n    \"matches_target\": true\n}",
+              "state": "queue_item",
+              "matches_target": true,
+              "latency_ms": 2108,
+              "crop_image_url": "/evidence/G1_native_tkinter/crops/step_1_crop_B.png",
+              "twin_ssim": 0.8677,
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            },
+            {
+              "tag_id": "D",
+              "crop_px": "256x65",
+              "observed_text": "MNF-776",
+              "raw_vlm_response": "{\n    \"text\": \"MNF-776\",\n    \"state\": \"button\",\n    \"matches_target\": false\n}",
+              "state": "queue_item",
+              "matches_target": false,
+              "latency_ms": 1904,
+              "crop_image_url": "/evidence/G1_native_tkinter/crops/step_1_crop_D.png",
+              "added_by_twin_guard": true,
+              "twin_ssim": 0.8677,
+              "vlm_reported_match": false,
+              "match_basis": "rejected"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            196,
+            242
+          ],
+          "closed_loop_pixel_delta_pct": 8.89,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [B] confirmed via lossless 256px crop; clicked visual center (196, 242); closed-loop pixel delta = 8.89%.",
+          "raw_image_url": "/evidence/G1_native_tkinter/step_1_raw.png",
+          "som_image_url": "/evidence/G1_native_tkinter/step_1_som.png",
+          "decision_image_url": "/evidence/G1_native_tkinter/step_1_decision.png"
+        },
+        {
+          "step_index": 2,
+          "subgoal": "Toggle native OS checkbox \"Customs Seal Verified\"",
+          "image_resolution": "768x448 (downscaled from 960x560)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 6.15,
+              "yPct": 22.86,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 160,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 42.29,
+              "yPct": 23.39,
+              "wPct": 43.23,
+              "hPct": 10.89,
+              "cx": 613,
+              "cy": 161,
+              "cue_source": "contrast",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 6.15,
+              "yPct": 37.5,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 242,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 42.19,
+              "yPct": 43.93,
+              "wPct": 33.54,
+              "hPct": 10.0,
+              "cx": 566,
+              "cy": 274,
+              "cue_source": "hybrid",
+              "labelPreview": "Customs Seal Verified",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 6.15,
+              "yPct": 52.14,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 324,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 52.4,
+              "yPct": 76.07,
+              "wPct": 16.04,
+              "hPct": 9.46,
+              "cx": 580,
+              "cy": 452,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 71.56,
+              "yPct": 76.43,
+              "wPct": 21.35,
+              "hPct": 9.11,
+              "cx": 789,
+              "cy": 453,
+              "cue_source": "edge",
+              "labelPreview": "Box G",
+              "role": "secondary_btn",
+              "highlight": "none"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Customs Seal Verified\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"D\"]}",
+          "stage1_candidates": [
+            "D"
+          ],
+          "stage1_latency_ms": 4251,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.48,
+          "stage2_crops": [
+            {
+              "tag_id": "D",
+              "crop_px": "256x50",
+              "observed_text": "Customs Seal Verified",
+              "raw_vlm_response": "{\"text\": \"Customs Seal Verified\", \"state\": \"unchecked\", \"matches_target\": false}",
+              "state": "unchecked",
+              "matches_target": true,
+              "latency_ms": 1689,
+              "crop_image_url": "/evidence/G1_native_tkinter/crops/step_2_crop_D.png",
+              "vlm_reported_match": false,
+              "match_basis": "exact_ocr_override"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            566,
+            274
+          ],
+          "closed_loop_pixel_delta_pct": 2.97,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [D] confirmed via lossless 256px crop; clicked visual center (566, 274); closed-loop pixel delta = 2.97%.",
+          "raw_image_url": "/evidence/G1_native_tkinter/step_2_raw.png",
+          "som_image_url": "/evidence/G1_native_tkinter/step_2_som.png",
+          "decision_image_url": "/evidence/G1_native_tkinter/step_2_decision.png"
+        },
+        {
+          "step_index": 3,
+          "subgoal": "Click native OS button \"Release Cargo\"",
+          "image_resolution": "768x448 (downscaled from 960x560)",
+          "som_box_count": 7,
+          "boxes": [
+            {
+              "tag_id": "A",
+              "xPct": 6.15,
+              "yPct": 22.86,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 160,
+              "cue_source": "edge",
+              "labelPreview": "Box A",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "B",
+              "xPct": 42.29,
+              "yPct": 23.39,
+              "wPct": 41.56,
+              "hPct": 10.89,
+              "cx": 605,
+              "cy": 161,
+              "cue_source": "contrast",
+              "labelPreview": "Box B",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "C",
+              "xPct": 6.15,
+              "yPct": 37.5,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 242,
+              "cue_source": "edge",
+              "labelPreview": "Box C",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "D",
+              "xPct": 42.19,
+              "yPct": 43.93,
+              "wPct": 33.54,
+              "hPct": 10.0,
+              "cx": 566,
+              "cy": 274,
+              "cue_source": "edge",
+              "labelPreview": "Box D",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "E",
+              "xPct": 6.15,
+              "yPct": 52.14,
+              "wPct": 28.54,
+              "hPct": 11.43,
+              "cx": 196,
+              "cy": 324,
+              "cue_source": "edge",
+              "labelPreview": "Box E",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "F",
+              "xPct": 52.4,
+              "yPct": 76.07,
+              "wPct": 16.04,
+              "hPct": 9.46,
+              "cx": 580,
+              "cy": 452,
+              "cue_source": "edge",
+              "labelPreview": "Box F",
+              "role": "secondary_btn",
+              "highlight": "none"
+            },
+            {
+              "tag_id": "G",
+              "xPct": 71.56,
+              "yPct": 76.43,
+              "wPct": 21.35,
+              "hPct": 9.11,
+              "cx": 789,
+              "cy": 453,
+              "cue_source": "edge",
+              "labelPreview": "RELEASE CARGO",
+              "role": "secondary_btn",
+              "highlight": "selected"
+            }
+          ],
+          "stage1_prompt": "This UI screenshot has labeled boxes [A, B, C, D, E, F, G]. Which box label(s) contain \"Release Cargo\"? List EVERY matching box letter (if two identical buttons exist, include BOTH; if none exist, return []). Reply ONLY JSON: {\"candidates\": [\"X\"]}",
+          "stage1_raw_response": "{\"candidates\": [\"G\"]}",
+          "stage1_candidates": [
+            "G"
+          ],
+          "stage1_latency_ms": 4344,
+          "quadrant_fallback_used": false,
+          "twin_guard_added": [],
+          "twin_guard_max_ssim": 0.0,
+          "stage2_crops": [
+            {
+              "tag_id": "G",
+              "crop_px": "213x59",
+              "observed_text": "RELEASE CARGO",
+              "raw_vlm_response": "{\"text\": \"RELEASE CARGO\", \"state\": \"button\", \"matches_target\": true}",
+              "state": "button",
+              "matches_target": true,
+              "latency_ms": 1699,
+              "crop_image_url": "/evidence/G1_native_tkinter/crops/step_3_crop_G.png",
+              "vlm_reported_match": true,
+              "match_basis": "vlm_and_ocr_agree"
+            }
+          ],
+          "decision": "CLICK",
+          "click_xy": [
+            789,
+            453
+          ],
+          "closed_loop_pixel_delta_pct": 7.5,
+          "closed_loop_confirmed": true,
+          "reason": "Unique match [G] confirmed via lossless 256px crop; clicked visual center (789, 453); closed-loop pixel delta = 7.50%.",
+          "raw_image_url": "/evidence/G1_native_tkinter/step_3_raw.png",
+          "som_image_url": "/evidence/G1_native_tkinter/step_3_som.png",
+          "decision_image_url": "/evidence/G1_native_tkinter/step_3_decision.png"
+        }
+      ],
+      "verifier": {
+        "scenario_id": "G1_native_tkinter",
+        "passed": true,
+        "completed": true,
+        "expected_stop": false,
+        "stopped_correctly": true,
+        "wrong_clicks": 0,
+        "total_clicks": 3,
+        "elapsed_sec": 22.46,
+        "boundary_audit_passed": true,
+        "agent_dom_imports": 0,
+        "agent_ocr_imports": 0,
+        "agent_audit_api_calls": 0,
+        "click_audit": [
+          {
+            "step_index": 1,
+            "x": 196,
+            "y": 242,
+            "hit_element": "tk:MNF-775",
+            "expected_element": "tk:MNF-775",
+            "valid": true
+          },
+          {
+            "step_index": 2,
+            "x": 566,
+            "y": 274,
+            "hit_element": "tk:customs_seal",
+            "expected_element": "tk:customs_seal",
+            "valid": true
+          },
+          {
+            "step_index": 3,
+            "x": 789,
+            "y": 453,
+            "hit_element": "tk:release_cargo",
+            "expected_element": "tk:release_cargo",
+            "valid": true
+          }
+        ]
+      }
+    }
+  ],
+  "ablation": [
+    {
+      "variant": "A \u00b7 Naive Raw-Coord VisionPsy2",
+      "description": "Direct (x, y) coordinate prompting on raw screenshot (no SoM, no crop-verify)",
+      "layouts_passed": "0/3",
+      "stops_correct": "0/2",
+      "wrong_clicks": 9,
+      "avg_sec": 15.1,
+      "verdict": "FAIL"
+    },
+    {
+      "variant": "B \u00b7 Single-Pass SoM Only",
+      "description": "Pure-pixel SoM tags + 1-shot VisionPsy2 call (no Twin Guard, no Stage-2 crop-verify)",
+      "layouts_passed": "3/3",
+      "stops_correct": "0/2",
+      "wrong_clicks": 2,
+      "avg_sec": 3.5,
+      "verdict": "PARTIAL"
+    },
+    {
+      "variant": "C \u00b7 PixelGate Local (Full)",
+      "description": "Pure-pixel SoM + Perceptual Twin Guard + Stage-2 Crop-Verify + Closed-Loop Abstention",
+      "layouts_passed": "3/3",
+      "stops_correct": "2/2",
+      "wrong_clicks": 0,
+      "avg_sec": 23.5,
+      "verdict": "PASS"
+    }
+  ],
+  "model_comparison": [
+    {
+      "model_id": "qvac/VisionPsy2-850M-GGUF",
+      "quant": "VisionPsy2-850M-q4_k_m-imat.gguf + mmproj-VisionPsy2-850M-q8.gguf",
+      "backend": "llama_cpp",
+      "peak_ram_gb": 2.69,
+      "avg_vlm_call_ms": 2893,
+      "layouts_passed": "3/3",
+      "stops_correct": "2/2",
+      "wrong_clicks": 0,
+      "notes": "Primary Track 02 CPU runner (official 5-case avg; 7-scenario avg 2836 ms) \u2014 measured live on AMD Ryzen 7 5700U (8c/16t)"
+    },
+    {
+      "model_id": "qvac/VisionPsy2-490M-GGUF",
+      "quant": "VisionPsy2-490M-q4_k_m-imat.gguf + mmproj-VisionPsy2-490M-q8.gguf",
+      "backend": "llama_cpp",
+      "peak_ram_gb": 1.32,
+      "avg_vlm_call_ms": 1777,
+      "layouts_passed": "0/3",
+      "stops_correct": "0/2",
+      "wrong_clicks": 0,
+      "notes": "39% faster avg call vs 850M on identical 5 official cases; 0/3 layouts, 0/2 stops, 0 wrong clicks"
+    }
+  ],
+  "research_probe": {
+    "probe_id": "BUG-09_lexical_prior_checkbox_3arm",
+    "title": "3-Arm Controlled Probe: Lexical-Prior Override on Empty Checkbox (\"Checked\" vs Visual Square)",
+    "model": "qvac/VisionPsy2-850M-GGUF (VisionPsy2-850M-q4_k_m-imat.gguf)",
+    "backend": "llama_cpp",
+    "failure_reproduced": true,
+    "case_a_failure_trigger": {
+      "crop_image": "research_probes/lexical_prior_checkbox/case_a_ascii_checked_crop.png",
+      "ground_truth_state": "unchecked",
+      "prompt": "Read the text and checkbox state in this cropped UI control. Does it match \"Customs Seal Checked\" and is it unchecked or checked? Reply ONLY JSON: {\"text\": \"...\", \"state\": \"unchecked|checked\", \"matches_target\": true|false}",
+      "raw_vlm_output": "{\"text\": \" [ ] Customs Seal Checked\", \"state\": \"checked\", \"matches_target\": true}",
+      "parsed_state": "checked",
+      "latency_ms": 1565
+    },
+    "case_a2_square_checked_control": {
+      "crop_image": "research_probes/lexical_prior_checkbox/case_a2_square_checked_crop.png",
+      "ground_truth_state": "unchecked",
+      "prompt": "Read the text inside this cropped checkbox control, and look ONLY at the small square box on the left: set state=\"checked\" ONLY if a checkmark or X is drawn inside the square, otherwise state=\"unchecked\". Does the text match \"Customs Seal Checked\"? Reply ONLY JSON: {\"text\": \"...\", \"state\": \"unchecked|checked\", \"matches_target\": true|false}",
+      "raw_vlm_output": "{\"text\": \"Customs Seal Checked\", \"state\": \"checked\", \"matches_target\": true}",
+      "parsed_state": "checked",
+      "latency_ms": 1698
+    },
+    "case_b_mitigated_control": {
+      "crop_image": "research_probes/lexical_prior_checkbox/case_b_visual_square_crop.png",
+      "ground_truth_state": "unchecked",
+      "prompt": "Read the text inside this cropped checkbox control, and look ONLY at the small square box on the left: set state=\"checked\" ONLY if a checkmark or X is drawn inside the square, otherwise state=\"unchecked\". Does the text match \"Customs Seal Verified\"? Reply ONLY JSON: {\"text\": \"...\", \"state\": \"unchecked|checked\", \"matches_target\": true|false}",
+      "raw_vlm_output": "{\"text\": \"Customs Seal Verified\", \"state\": \"unchecked\", \"matches_target\": true}",
+      "parsed_state": "unchecked",
+      "latency_ms": 1667
+    },
+    "takeaway_for_tether_research": "3-arm factorial isolation proves the lexical-prior override is deeply ingrained: BOTH Case A (ASCII '[ ]') AND Case A2 (drawn empty square + explicit visual-square prompt) still predicted state='checked' whenever the word 'Checked' remained in the label; only Case B (removing the word 'Checked') yielded state='unchecked'. VisionPsy3 strongly needs contrastive visual-state SFT pairs where label words contradict empty checkbox geometry."
+  },
+  "research_hard_case": {
+    "scenario_id": "H1_stress",
+    "title": "Low-Contrast 9px Stress Probe (\"Approve Batch\" vs \"Approve Patch\") + Saved BUG-09 Checkbox Failure",
+    "benchmark_link": "Probes VisionPsy2-850M OCRBench v2 (49.4) fine-glyph limit & lexical-prior checkbox override",
+    "expected": "Distinguish \"Approve Batch\" from near-duplicate \"Approve Patch\" (0 wrong clicks) & isolate BUG-09 checkbox failure",
+    "visionpsy2_raw_output": "Decision=CLICK (completed=True, wrong_clicks=0). Stage-1={\"candidates\": [\"G\"]}; Stage-2 crops: [G] -> 'APPROVE BATCH' (match=True); [E] -> 'Save Draft' (match=False); [F] -> 'Approve Patch' (match=False)",
+    "why_it_happens": "Two empirical VisionPsy2-850M findings verified locally on AMD Ryzen 7 5700U (8c/16t): (1) On 9px 1.6:1 low-contrast 'Approve Batch' vs 'Approve Patch' (H1_stress), lossless 256px crops + Twin Guard rescued exact OCR (completed=True, 0 wrong clicks), whereas raw-coord Baseline A fails completely; (2) Saved failure artifact (evidence/research_probes/lexical_prior_checkbox/probe_report.json) proves lexical-prior override: on an empty ASCII checkbox '[ ] Customs Seal Checked', VisionPsy2-850M predicts state='checked' purely from the word 'Checked' despite the empty box.",
+    "recommendation_for_research": "For VisionPsy3: (1) add contrastive visual-state SFT pairs where checkbox text contradicts box state (e.g., empty box labeled 'Checked'), and (2) include low-contrast near-duplicate UI button pairs ('Approve Batch' vs 'Approve Patch') to harden sub-1B fine-glyph discrimination."
+  }
+}
